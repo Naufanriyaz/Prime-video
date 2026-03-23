@@ -1,0 +1,229 @@
+* {
+    font-family: "Amazon Ember", Arial, sans-serif;
+}
+
+header {
+    background-image: url(background-img6.jpg);
+    background-size: cover;
+    height: 600px;
+    width: 1500px;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+.left-side {
+    display: flex;
+    color: white;
+
+}
+
+
+
+.left-side p {
+    padding: 8px 16px;
+    font-size: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.right-side {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    color: white;
+}
+
+.left-side p:hover {
+    background-color: white;
+    color: black;
+}
+
+.right-side i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    transition: 0.3;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.right-side i:hover {
+    background-color: rgba(255, 255, 255);
+    color: black;
+}
+
+.movie-name {
+
+    color: white;
+    padding: 50px;
+    width: 450px;
+    text-align: center;
+}
+
+.head-movie {
+    font-size: 50px;
+    font-family: 'Old English Text MT', serif;
+}
+
+.lag {
+    font-size: 28px;
+}
+
+.play-list {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    width: 500px;
+    height: 50px;
+}
+
+.play-button {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    border-radius: 8px;
+    text-align: center;
+    background-color: white;
+    font-size: 20px;
+    font-weight: bold;
+    width: 250px;
+    height: 60px;
+
+}
+
+.play-button i {
+    font-size: 30px;
+}
+
+.play-button:hover {
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+
+.play-icon {
+
+    color: lightgray;
+    width: 170px;
+    margin-left: 30px;
+    font-size: 60px;
+    height: 80px;
+}
+
+.play-icon i {
+
+    border-radius: 60px;
+}
+
+.play-icon i:hover {
+    color: gray;
+    cursor: pointer;
+}
+
+
+
+.card-name {
+    display: flex;
+    height: 50px;
+    align-items: center;
+    padding: 0 20px;
+    gap: 50px;
+
+}
+
+.card-name h2 {
+    color: white;
+    font-size: 22px;
+
+}
+
+.card-name p {
+    color: lightgray;
+    cursor: pointer;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.row-1 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 0 20px;
+}
+
+
+
+.under-part {
+    color: white;
+    display: flex;
+    width: 200px;
+    height: 30px;
+    margin-left: 50px;
+    gap: 5px;
+
+
+}
+
+.under-part i {
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+.card img {
+    height: 150px;
+    width: 280px;
+    border-radius: 15px;
+
+}
+
+.card:hover {
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+
+footer {
+    color: white;
+    background-color: black;
+}
+
+.prime-logo {
+    text-align: center;
+
+}
+
+.prime-logo img {
+    width: 200px;
+    height: 80px;
+}
+
+.terms {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.p-blue {
+    color: #0f79af;
+}
+
+.p-gray {
+    color: #8197a4;
+    font-size: 15px;
+}
